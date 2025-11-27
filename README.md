@@ -1,1 +1,1 @@
-# Data-Analytics-Projects-in-python-covid
+# EDA-Projects
